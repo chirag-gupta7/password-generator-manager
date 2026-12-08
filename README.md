@@ -1,5 +1,7 @@
 # Password Generator & Manager (Educational Demo)
 
+![Password manager preview](./preview.png)
+
 A client-side password generator and manager built with React.
 
 > **Security warning:** This project has not been independently audited. Do not store real credentials in it. In particular, master-password verification uses an unsalted SHA-256 hash, and browser local storage is not protected from malicious extensions or same-origin script injection.
